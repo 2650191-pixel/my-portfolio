@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nothing</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #0e0e10; color: #ededea; font: 17px/1.6 system-ui, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+  header { min-height: 80vh; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; }
+  h1 { font-size: clamp(3.5rem, 14vw, 8rem); letter-spacing: -0.05em; line-height: 1; }
+  header p { margin: 16px 0 32px; color: #a5a5a0; font-size: 1.25rem; }
+  button { font: inherit; padding: 12px 24px; border: 1px solid #ededea; border-radius: 99px; background: none; color: inherit; cursor: pointer; }
+  button:hover, button:focus-visible { background: #e1e1a7; color: #0e0e10; }
+  #out { min-height: 1.6em; margin-top: 16px; color: #a5a5a0; }
+  section { padding: 56px 0; border-top: 1px solid #2a2a2e; }
+  h2 { margin-bottom: 16px; }
+  ul { list-style: none; }
+  li { padding: 8px 0; }
+  footer { padding: 32px 0; color: #77777a; font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>Nothing.</h1>
+    <p>The app that does absolutely nothing, beautifully.</p>
+    <button id="btn">Do nothing</button>
+    <p id="out" aria-live="polite"></p>
+  </header>
+  <section>
+    <h2>Features</h2>
+    <ul>
+      <li>No notifications</li>
+      <li>No sign-up</li>
+      <li>No updates, ever</li>
+    </ul>
+  </section>
+  <section>
+    <h2>Pricing</h2>
+    <p>Free. You get what you pay for.</p>
+  </section>
+  <footer>Nothing is a made-up project. Nothing reserved.</footer>
+</main>
+<script>
+  const lines = ["Nothing happened.", "Still nothing.", "Great job doing nothing.", "You're getting good at this.", "Nothing, but faster."];
+  let n = 0;
+  document.getElementById("btn").onclick = () => {
+    document.getElementById("out").textContent = lines[n++ % lines.length];
+  };
+</script>
+</body>
+</html>
